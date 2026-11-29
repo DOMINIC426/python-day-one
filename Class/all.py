@@ -22,7 +22,18 @@ def greeting():
 def mood():
     print("My mood today is so nice")
 
+def find_max(*numbers:list):
+    max = numbers[0]
+    for i in numbers:
+        if i>numbers:
+            max=i
+            print(f"the maximum number is {max}")
+
 
 
 d= Dog("Dog","brown",30)
 print(d.name)
+
+
+
+find_max(30,89)
