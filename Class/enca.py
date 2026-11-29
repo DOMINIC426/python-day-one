@@ -17,3 +17,10 @@ print(e.name)
 e.set_salary(4000)
 print(e.get_salary())
 
+
+#import all
+#all.greeting()
+
+##just import greeting 
+from all import greeting
+greeting()

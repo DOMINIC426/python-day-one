@@ -16,6 +16,12 @@ class Dog(Animal):
         self.weight=weight
         
 
+def greeting():
+    print("Hey i am method from all python")
+
+def mood():
+    print("My mood today is so nice")
+
 
 
 d= Dog("Dog","brown",30)
