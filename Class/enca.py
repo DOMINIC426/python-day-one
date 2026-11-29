@@ -6,10 +6,14 @@ class Employee:
 
     def get_salary(self):
         return self.__salary
+    
+    def set_salary(self,salary):
+        self.__salary=salary
 
 
 
-e = Employee("Dominic",5000)
+e = Employee(salary=500,name="Big bro")
 print(e.name) 
+e.set_salary(4000)
 print(e.get_salary())
 
