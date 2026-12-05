@@ -14,6 +14,7 @@ class Employee:
 
 e = Employee(salary=500,name="Big bro")
 print(e.name) 
+print('my name is 'e.name)
 e.set_salary(4000)
 print(e.get_salary())
 
